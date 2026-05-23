@@ -1,7 +1,7 @@
 import { NextRequest, NextResponse } from "next/server";
 
 const MODEL_IDS: Record<string, string> = {
-  fast: "gemini-2.0-flash",
+  fast: "gemini-2.5-flash",
   pro: "gemini-1.5-pro",
 };
 
